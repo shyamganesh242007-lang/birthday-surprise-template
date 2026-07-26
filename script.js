@@ -39,8 +39,7 @@ const nextBtn = document.getElementById("nextBtn");
 
 const memoryTitle = document.getElementById("memoryTitle");
 const photoCaption = document.getElementById("photoCaption");
-const memoryDate = document.getElementById("memoryDate");
-const memoryPlace = document.getElementById("memoryPlace");
+
 
 const memoryContinueBtn = document.getElementById("memoryContinueBtn");
 
@@ -322,9 +321,7 @@ function loadPhoto(){
 
         photoCaption.innerText=photos[currentPhoto].caption;
 
-        memoryDate.innerText="📅 "+photos[currentPhoto].date;
-
-        memoryPlace.innerText="📍 "+photos[currentPhoto].place;
+        
 
         if(currentPhoto===photos.length-1){
 
