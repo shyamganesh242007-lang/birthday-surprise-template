@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎁 Something Special For You</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="overlay"></div>
+
+    <!-- HOME CONTAINER -->
+    <div class="container" id="homeScreen">
+
+        <h1>A Special Surprise 🎁</h1>
+
+        <p>Someone very special is about to open this...</p>
+
+        <img src="images/gift.png" id="giftBox" alt="Gift Box">
+
+        <!-- PIN SCREEN -->
+        <div id="pinScreen" style="display:none;">
+
+            <h2>🔐 Secret PIN</h2>
+
+            <p>Only my best friend knows this 🌜</p>
+
+            <input type="password" id="pinInput" placeholder="Enter PIN">
+
+            <br><br>
+
+            <button id="unlockBtn">Unlock</button>
+
+        </div>
+
+        <!-- WELCOME SCREEN -->
+        <div id="welcomeScreen" class="screen" style="display:none;">
+
+            <h2>🎉 Happy Birthday❤️🤌</h2>
+
+            <p id="typingText"></p>
+
+            <button id="continueBtn">Continue ➜</button>
+
+        </div>
+
+        <!-- GALLERY SCREEN -->
+        <div id="galleryScreen" class="screen full-screen" style="display:none;">
+
+            <h2>📸 Our Beautiful Memories</h2>
+
+            <div class="gallery-container">
+
+                <button id="prevBtn">❮</button>
+
+                <img id="galleryImage" src="" alt="Memory">
+
+                <button id="nextBtn">❯</button>
+
+            </div>
+
+            <div class="memory-card">
+
+    <h3 id="memoryTitle">❤️ Our Memory</h3>
+
+    <p id="photoCaption"></p>
+
+    <div class="memory-details">
+
+        <span id="memoryDate">📅 Date</span>
+
+        <span id="memoryPlace">📍 Place</span>
+
+    </div>
+
+</div>
+
+<button id="memoryContinueBtn">Continue ❤️</button>
+
+        </div>
+
+    </div>
+    <!-- HOME CONTAINER ENDS -->
+
+    <!-- LETTER SCREEN -->
+    
+<div id="letterScreen" class="screen full-screen" style="display:none;">
+
+    <div class="envelope-container">
+
+        <div class="envelope-front">
+
+            <div class="heart">💌</div>
+
+            <h2>A Letter For You</h2>
+
+            <p>This letter is only for you ❤️</p>
+
+            <button id="openLetterBtn">
+                Open Letter
+            </button>
+
+        </div>
+
+        <div class="letter" id="letterBox">
+
+            <h2>💖 Happy Birthday</h2>
+
+            <p id="letterText"></p>
+            <button id="nextSurpriseBtn" style="display:none;">
+    Next Surprise 🎂
+</button>
+        </div>
+
+    </div>
+
+</div>
+<!-- =========================
+     CAKE SCREEN
+========================= -->
+
+<div id="cakeScreen" class="screen full-screen" style="display:none;">
+
+    <h1>🎉 One More Surprise 🎉</h1>
+
+    <p>Make a wish before blowing the candles ❤️</p>
+
+    <div class="cake">
+
+        <div class="candles">
+
+            <span class="flame"></span>
+            <span class="flame"></span>
+            <span class="flame"></span>
+
+        </div>
+
+        🎂
+
+    </div>
+
+    <button id="blowBtn">
+        Blow the Candles 🕯️
+    </button>
+
+</div>
+<!-- =========================
+     FINAL SCREEN
+========================= -->
+
+<div id="finalScreen" class="screen full-screen" style="display:none;">
+
+    <h1>🎉 Happy Birthday! 🎉</h1>
+
+    <div id="confettiContainer"></div>
+
+    <h2>❤️ Thank You ❤️</h2>
+
+    <p class="finalMessage">
+
+        I hope this little surprise made you smile.🥰
+
+        You deserve all the happiness in the world.🙌
+
+        May your birthday be filled with joy, love and unforgettable memories.✨
+
+        Happy Birthday once again! ❤️🎂
+
+    </p>
+
+</div>
+
+<!-- =========================
+     HUG ANIMATION
+========================= -->
+
+<div id="hugAnimationScreen" style="display:none;">
+
+    <lottie-player
+        src="lottie/hug.json"
+        background="transparent"
+        speed="1"
+        style="width:400px;height:400px;"
+        autoplay
+        loop>
+    </lottie-player>
+
+    <div id="thoughtBubble"></div>
+
+
+</div>
+
+<!-- =========================
+     QUESTION SCREEN
+========================= -->
+
+<div id="questionScreen" style="display:none;">
+
+    <h1>🥹 One Last Question...</h1>
+
+    <h2>Do you miss me? ❤️</h2>
+
+    <div class="answerButtons">
+
+        <button id="yesBtn">YES ❤️</button>
+
+        <button id="noBtn">NO 😏</button>
+
+    </div>
+
+</div>
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

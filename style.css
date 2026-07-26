@@ -1,0 +1,1335 @@
+/* =========================================
+   RESET
+========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* =========================================
+   BODY
+========================================= */
+
+body{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:url("images/background.png") center/cover no-repeat fixed;
+
+    overflow-y:auto;
+    overflow-x:hidden;
+
+}
+
+/* =========================================
+   OVERLAY
+========================================= */
+
+.overlay{
+
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.35);
+
+    z-index:1;
+
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.container{
+
+    position:relative;
+    z-index:2;
+
+    width:90%;
+    max-width:1200px;
+
+    min-height:92vh;
+
+    padding:30px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+
+    overflow-y:auto;
+    overflow-x:hidden;
+
+}
+
+/* =========================================
+   TEXT
+========================================= */
+
+h1{
+
+    color:#fff;
+
+    margin-bottom:15px;
+
+    text-shadow:0 0 15px rgba(255,255,255,.7);
+
+}
+
+h2{
+
+    color:white;
+
+    margin-bottom:15px;
+
+}
+
+p{
+
+    color:#f5f5f5;
+
+    margin-bottom:20px;
+
+    line-height:1.6;
+
+}
+
+/* =========================================
+   BUTTON
+========================================= */
+
+button{
+
+    padding:14px 34px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff4f81;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* =========================================
+   GIFT
+========================================= */
+
+#giftBox{
+
+    width:220px;
+
+    cursor:pointer;
+
+    animation:floatGift 2.5s ease-in-out infinite;
+
+    transition:.3s;
+
+}
+
+#giftBox:hover{
+
+    transform:scale(1.08);
+
+}
+
+@keyframes floatGift{
+
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+    100%{transform:translateY(0);}
+
+}
+/* =========================================
+   PIN SCREEN
+========================================= */
+
+#pinScreen{
+
+    display:none;
+
+    margin-top:25px;
+
+    opacity:0;
+    transform:translateY(25px);
+
+    transition:.4s ease;
+
+}
+
+#pinScreen.show{
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+
+#pinInput{
+
+    width:240px;
+
+    padding:12px;
+
+    border:none;
+    outline:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+/* =========================================
+   WELCOME SCREEN
+========================================= */
+
+.screen{
+
+    animation:fadeIn .4s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+#typingText{
+
+    max-width:700px;
+
+    margin:20px auto;
+
+    line-height:1.8;
+
+}
+
+#continueBtn{
+
+    display:none;
+
+}
+
+/* =========================================
+   SHAKE
+========================================= */
+
+.shake{
+
+    animation:shake .35s;
+
+}
+
+@keyframes shake{
+
+    0%{transform:translateX(0);}
+    25%{transform:translateX(-8px);}
+    50%{transform:translateX(8px);}
+    75%{transform:translateX(-8px);}
+    100%{transform:translateX(0);}
+
+}
+
+/* =========================================
+   GALLERY
+========================================= */
+
+.full-screen{
+
+    width:100%;
+
+    min-height:100%;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    overflow-y:auto;
+
+    padding-bottom:30px;
+
+}
+.gallery-container{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-top:20px;
+
+}
+
+#galleryImage{
+
+    width:100%;
+
+    max-width:360px;
+
+    max-height:470px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:3px solid rgba(255,255,255,.25);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+    transition:opacity .3s ease;
+
+}
+
+#prevBtn,
+#nextBtn{
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.18);
+
+    color:white;
+
+    font-size:28px;
+
+    backdrop-filter:blur(10px);
+
+    transition:.25s;
+
+}
+
+#prevBtn:hover,
+#nextBtn:hover{
+
+    background:white;
+
+    color:black;
+
+}
+
+/* =========================================
+   MEMORY CARD
+========================================= */
+
+.memory-card{
+
+    width:100%;
+
+    max-width:700px;
+
+    margin-top:20px;
+
+    padding:22px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+}
+
+#memoryTitle{
+
+    color:white;
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+#photoCaption{
+
+    color:white;
+
+    font-size:18px;
+
+    line-height:1.7;
+
+}
+
+.memory-details{
+
+    margin-top:20px;
+
+    padding-top:15px;
+
+    border-top:1px solid rgba(255,255,255,.2);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    color:#ffffffcc;
+
+}
+/* =========================================
+   LETTER SCREEN
+========================================= */
+
+#letterScreen{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+
+}
+.envelope-container{
+
+    position:relative;
+
+    z-index:10000;
+
+}
+.envelope{
+
+    width:340px;
+    height:230px;
+
+    background:#f8d7a3;
+
+    border-radius:14px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+}
+
+
+
+.letter h2{
+
+    color:#ff4f81;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+#letterText{
+
+    color:#444;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+}
+
+/* =========================================
+   MEMORY CONTINUE BUTTON
+========================================= */
+
+#memoryContinueBtn{
+
+    margin-top:25px;
+
+    padding:14px 36px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(135deg,#ff5fa2,#9b59ff);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+#memoryContinueBtn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+#memoryContinueBtn:active{
+
+    transform:scale(.98);
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width:768px){
+
+    .container{
+
+        width:95%;
+        min-height:100vh;
+
+        padding:20px;
+
+        border-radius:0;
+
+    }
+
+    h1{
+
+        font-size:28px;
+
+    }
+
+    h2{
+
+        font-size:24px;
+
+    }
+
+    p{
+
+        font-size:15px;
+
+    }
+
+    #giftBox{
+
+        width:170px;
+
+    }
+
+    #pinInput{
+
+        width:100%;
+
+        max-width:260px;
+
+    }
+
+    .gallery-container{
+
+        gap:8px;
+
+    }
+
+    #galleryImage{
+
+        max-width:260px;
+        max-height:340px;
+
+    }
+
+    #prevBtn,
+    #nextBtn{
+
+        width:42px;
+        height:42px;
+
+        font-size:20px;
+
+    }
+
+    .memory-card{
+
+        padding:18px;
+
+    }
+
+    #memoryTitle{
+
+        font-size:24px;
+
+    }
+
+    #photoCaption{
+
+        font-size:16px;
+
+    }
+
+    .memory-details{
+
+        flex-direction:column;
+
+        gap:8px;
+
+        align-items:center;
+
+    }
+
+    .envelope{
+
+        width:95%;
+        height:220px;
+
+    }
+
+    .letter{
+
+        padding:16px;
+
+    }
+
+    #letterText{
+
+        font-size:15px;
+
+    }
+
+    #memoryContinueBtn{
+
+        width:100%;
+        max-width:280px;
+
+    }
+
+}
+.showButton{
+
+    animation:buttonPop .5s ease;
+
+}
+
+@keyframes buttonPop{
+
+    0%{
+        opacity:0;
+        transform:scale(.6);
+    }
+
+    70%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+/* =========================
+   ENVELOPE
+========================= */
+
+.envelope-container{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+}
+
+.envelope-front{
+
+    width:420px;
+
+    padding:40px;
+
+    background:#f8d7a3;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+    transition:.5s;
+
+}
+
+.envelope-front h2{
+
+    color:#a83d5d;
+
+    margin:20px 0 10px;
+
+}
+
+.envelope-front p{
+
+    color:#555;
+
+}
+
+.heart{
+
+    font-size:55px;
+
+    animation:floatHeart 2s infinite ease-in-out;
+
+}
+
+@keyframes floatHeart{
+
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+
+}
+
+#openLetterBtn{
+
+    margin-top:15px;
+
+}
+
+#letterBox{
+
+    display:none;
+
+    width:650px;
+
+    max-width:90vw;
+
+    background:white;
+
+    color:#333;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    margin-top:20px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.35);
+
+}
+
+#letterBox h2{
+
+    color:#ff4f81;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+#letterText{
+
+    color:#444;
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+@media(max-width:768px){
+
+.envelope-front{
+
+    width:90%;
+
+    padding:30px;
+
+}
+
+#letterBox{
+
+    width:95%;
+
+    padding:20px;
+
+}
+
+}
+/* =========================
+   LETTER OPEN ANIMATION
+========================= */
+
+.envelope-front{
+
+    transition:.6s ease;
+
+}
+
+.envelope-hide{
+
+    opacity:0;
+
+    transform:scale(.8);
+
+}
+
+#letterBox{
+
+    display:none;
+
+    opacity:0;
+
+    transform:translateY(80px);
+
+    transition:.8s ease;
+
+}
+
+#letterBox.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+#nextSurpriseBtn{
+
+    display:none;
+
+    margin:30px auto 0;
+
+    padding:15px 40px;
+
+    background:linear-gradient(135deg,#ff5fa2,#ff8a00);
+
+    color:white;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+/* =========================
+   CAKE SCREEN
+========================= */
+#cakeScreen{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:none;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+#cakeScreen *{
+
+    position:relative;
+
+    z-index:10000;
+
+}
+
+.cake{
+
+    font-size:170px;
+
+    margin:30px 0;
+
+    position:relative;
+
+}
+
+.candles{
+
+    position:absolute;
+
+    top:-15px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    gap:18px;
+
+}
+
+.flame{
+
+    width:12px;
+
+    height:22px;
+
+    background:gold;
+
+    border-radius:50% 50% 50% 50%;
+
+    box-shadow:0 0 15px orange;
+
+    animation:flicker .25s infinite alternate;
+
+}
+
+@keyframes flicker{
+
+    from{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:scale(.75);
+
+        opacity:.6;
+
+    }
+
+}
+
+.flame.off{
+
+    opacity:0;
+
+    transform:scale(0);
+
+}
+
+#blowBtn{
+
+    margin-top:20px;
+
+}
+/* =========================
+   FINAL SCREEN
+========================= */
+
+#finalScreen{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:none;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    z-index:99999;
+
+    overflow:hidden;
+
+}
+
+.finalMessage{
+
+    max-width:700px;
+
+    margin-top:20px;
+
+    font-size:22px;
+
+    line-height:2;
+
+    color:white;
+
+    text-shadow:
+        0 0 8px #ffffff,
+        0 0 20px #ff5fa2,
+        0 0 35px #ff5fa2;
+
+    animation:glowText 2s ease-in-out infinite alternate;
+
+}
+
+@keyframes glowText{
+
+    from{
+
+        text-shadow:
+        0 0 8px #fff,
+        0 0 20px #ff5fa2,
+        0 0 35px #ff5fa2;
+
+    }
+
+    to{
+
+        text-shadow:
+        0 0 15px #fff,
+        0 0 35px #ff7ac3,
+        0 0 55px #ff7ac3;
+
+    }
+
+}
+
+#confettiContainer{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}
+
+.confetti{
+
+    position:absolute;
+
+    width:10px;
+
+    height:18px;
+
+    animation:fall 4s linear forwards;
+
+}
+
+@keyframes fall{
+
+    from{
+
+        transform:translateY(-100vh) rotate(0deg);
+
+    }
+
+    to{
+
+        transform:translateY(110vh) rotate(720deg);
+
+    }
+
+}
+/* =========================
+   FINAL MESSAGE GLOW
+========================= */
+
+#finalScreen h1{
+
+    color:#ffffff;
+
+    text-shadow:
+        0 0 10px #fff,
+        0 0 20px #ff4f81,
+        0 0 40px #ff4f81,
+        0 0 70px #ff4f81;
+
+    animation:glowTitle 2s ease-in-out infinite alternate;
+
+}
+
+#finalScreen h2{
+
+    color:#ffd6e8;
+
+    text-shadow:
+        0 0 8px #fff,
+        0 0 20px #ff5fa2;
+
+    animation:glowSubtitle 2s ease-in-out infinite alternate;
+
+}
+
+.finalMessage{
+
+    color:white;
+
+    text-shadow:
+        0 0 8px rgba(255,255,255,.8),
+        0 0 20px rgba(255,95,162,.7);
+
+    animation:glowMessage 3s ease-in-out infinite;
+
+}
+
+@keyframes glowTitle{
+
+    from{
+
+        text-shadow:
+            0 0 10px #fff,
+            0 0 20px #ff4f81,
+            0 0 40px #ff4f81;
+
+    }
+
+    to{
+
+        text-shadow:
+            0 0 15px #fff,
+            0 0 35px #ff4f81,
+            0 0 60px #ff4f81,
+            0 0 90px #ff4f81;
+
+    }
+
+}
+
+@keyframes glowSubtitle{
+
+    from{
+
+        opacity:.8;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes glowMessage{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    100%{
+
+        transform:scale(1.02);
+
+    }
+
+}
+/* =========================
+   HUG ANIMATION SCREEN
+========================= */
+
+#hugAnimationScreen{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    flex-direction:column;
+
+    background:rgba(0,0,0,.35);
+
+    backdrop-filter:blur(8px);
+
+    z-index:999999;
+
+}
+
+#thoughtBubble{
+    cursor:pointer;
+
+    transition:.3s;
+
+    margin-top:25px;
+
+    padding:18px 35px;
+
+    background:white;
+
+    color:#ff4f81;
+
+    font-size:26px;
+
+    font-weight:bold;
+
+    border-radius:40px;
+
+    opacity:0;
+
+    transform:translateY(20px);
+
+    transition:.8s;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+#thoughtBubble.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+#thoughtBubble:hover{
+
+    transform:scale(1.08);
+
+}
+/* =========================
+   QUESTION SCREEN
+========================= */
+
+#questionScreen{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:none;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999999;
+
+    text-align:center;
+
+}
+
+.answerButtons{
+
+    position:relative;
+
+    width:500px;
+
+    height:250px;
+
+    margin-top:40px;
+
+}
+
+#yesBtn,
+#noBtn{
+
+    position:absolute;
+
+    padding:15px 35px;
+
+    font-size:20px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+}
+
+#yesBtn{
+
+    left:80px;
+
+    top:90px;
+
+}
+
+#noBtn{
+
+    right:80px;
+
+    top:90px;
+
+    transition:.3s;
+
+}
